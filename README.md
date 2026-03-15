@@ -2,4 +2,4 @@
 my first git
 <br>
 
-by shreya
+author - shreya srivastava (s24cseu2252)
